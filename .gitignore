@@ -1,0 +1,26 @@
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.env
+
+# OS
+.DS_Store
+
+# Data (don't commit datasets)
+data/*
+!data/.gitkeep
+
+# Models / outputs
+models/*
+outputs/*
+!models/.gitkeep
+!outputs/.gitkeep
+
+*.pkl
+*.joblib
+
+# IDE
+.vscode/
+.idea/
